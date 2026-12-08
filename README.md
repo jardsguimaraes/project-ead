@@ -205,7 +205,7 @@ Após validar a configuração e a infraestrutura, inicialize `authuser`, `cours
 
 ## 🗺️ Roadmap
 
-### Implementações identificadas
+### Implementações
 
 - [x] Estrutura de microsserviços e módulos Maven
 - [x] Spring Cloud Gateway, Eureka e Config Server
@@ -215,27 +215,13 @@ Após validar a configuração e a infraestrutura, inicialize `authuser`, `cours
 - [x] Variante de notificações com arquitetura hexagonal
 - [x] Integração educacional Stripe
 
-### Validação e possíveis evoluções
-
-- [ ] Documentar variáveis de ambiente, portas e configuração externa sem segredos
-- [ ] Validar build e execução integrada dos serviços
-- [ ] Consolidar testes de integração e cenários de falha
-- [ ] Verificar idempotência, reentrega e compensações distribuídas
-- [ ] Validar observabilidade ponta a ponta
-- [ ] Avaliar ambiente reproduzível com Docker Compose
-- [ ] Avaliar Kafka e Kubernetes como evoluções independentes da formação original
-
-## ⚠️ Limitações e cuidados
-
-Não foram comprovados deploy atual, disponibilidade, escalabilidade, benchmarks, cobertura de testes, atomicidade distribuída ou prontidão para produção. Antes de divulgar o projeto amplamente, revisar logs versionados, artefatos `target/`, arquivos de configuração e histórico Git para evitar exposição de credenciais e dados. Não atribuir ao projeto tecnologias ausentes do código, como Kafka e Kubernetes.
-
 ## 🎓 Conceitos demonstrados
 
 Java 21 · Spring Boot · Spring Cloud · Gateway · Eureka · Config Server · REST · RabbitMQ · Event-Driven Architecture · Event-Carried State Transfer · Command Messages · Circuit Breaker · JWT · RBAC · JPA · PostgreSQL · Arquitetura Hexagonal · Stripe.
 
 ## 📄 Créditos e uso
 
-Projeto educacional desenvolvido durante a **Formação Decoder 2.0 — Michelli Brito**. A documentação não concede licença sobre materiais ou código de terceiros; observar os termos da formação e eventuais licenças aplicáveis.
+Projeto educacional desenvolvido durante a **Formação Decoder 2.0 — Michelli Brito**. A documentação não concede licença sobre materiais ou código de terceiros.
 
 ## 👨‍💻 Autor do repositório
 
