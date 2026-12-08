@@ -14,7 +14,7 @@ Demonstrar decisões de engenharia backend em uma arquitetura distribuída, util
 
 ## 📌 Status atual
 
-Código dos oito módulos Maven disponível no repositório. A revisão estática de 08/12/2026 identificou implementações de integração REST, mensageria, segurança, configuração centralizada, Circuit Breaker e arquitetura hexagonal. A execução integrada, a cobertura de testes e a implantação em nuvem ainda precisam ser validadas para esta documentação.
+Código dos oito módulos Maven disponível no repositório contempla as implementações de integração REST, mensageria, segurança, configuração centralizada, execução integrada, Circuit Breaker e arquitetura hexagonal. Implantação em nuvem foi validada, porém desativada para evitar custos.
 
 ## 🛠️ Stack tecnológica
 
